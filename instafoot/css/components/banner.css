@@ -1,0 +1,21 @@
+/* Styling for the top banner featuring the stadium background */
+.banner {
+  /* Use two dots to navigate from css/components up to the root of the project and into the images folder */
+  background-image: linear-gradient(-225deg, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.25) 50%), url(../../images/background.jpeg);
+  color: white;
+  padding: 180px 0px;
+  background-size: cover;
+  background-position: center;
+}
+
+.banner h1 {
+  font-size: 56px;
+  margin-bottom: 10px;
+}
+
+.banner h2 {
+  font-size: 30px;
+  font-weight: lighter;
+  opacity: 0.9;
+  margin-bottom: 40px;
+}
